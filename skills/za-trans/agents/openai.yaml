@@ -1,0 +1,4 @@
+interface:
+  display_name: "za-trans · 南非商品图广告本地化"
+  short_description: "将现有电商商品图的广告文案改写成南非英语，逐张出图并验收保存。"
+  default_prompt: "用 $za-trans 将指定文件夹中的商品图改写为南非英语广告图，逐张验收后另存。"
