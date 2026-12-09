@@ -4,6 +4,21 @@
 
 ## 安装
 
+### 终端一行安装
+
+已安装 Codex CLI 和 Git 时，在 macOS 或 Linux 终端、Windows PowerShell 7 或命令提示符中运行：
+
+```sh
+codex plugin marketplace add eeeGen/za-trans && codex plugin add za-trans@za-trans-marketplace
+```
+
+### 从桌面客户端的「插件」安装
+
+1. 打开「插件」，选择「添加市场」，输入 `https://github.com/eeeGen/za-trans`。如果客户端没有显示「添加市场」，先在终端运行 `codex plugin marketplace add eeeGen/za-trans`，再重启客户端。
+2. 选择 **eeeGen · za-trans** 市场，打开 **za-trans · 南非商品图本地化**，点击安装。
+
+### 作为独立技能安装
+
 在 Codex 中发送这条消息：
 
 ```text
@@ -14,7 +29,7 @@
 
 ## 使用
 
-安装后，在新的 Codex 对话中输入 `$za-trans`，并提供商品图文件或文件夹。例如：
+安装后，在新的 Codex 对话中选择 `za-trans` 技能，并提供商品图文件或文件夹。独立技能也可以通过输入 `$za-trans` 调用。例如：
 
 ```text
 使用 $za-trans，将 E:\商品图\原图 中的广告文案改写成南非英语，逐张验收后另存。

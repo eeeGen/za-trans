@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "za-trans",
+  "version": "1.0.0",
+  "description": "将电商商品图中的广告文案改写为南非英语，并在原版式中替换文字。",
+  "repository": "https://github.com/eeeGen/za-trans",
+  "author": {
+    "name": "eeeGen"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "za-trans · 南非商品图本地化",
+        "shortDescription": "将商品图文案改写为南非英语",
+        "longDescription": "在原版式中替换商品图内的广告文字，逐张检查文案和画面后另存。",
+        "developerName": "eeeGen",
+        "category": "Productivity"
+      }
+    }
+  }
+}
